@@ -1,0 +1,26 @@
+{
+  "RTN_INT2": [
+    "python",
+    "scripts/paper_experiments/latency/run_rtn.py",
+    "--phase", "{phase}",
+    "--method", "RTN_INT2",
+    "--frames", "{frames}",
+    "--config-path", "Self-Forcing/third_party/Self-Forcing/configs/self_forcing_dmd.yaml",
+    "--default-config-path", "Self-Forcing/third_party/Self-Forcing/configs/default_config.yaml",
+    "--checkpoint-path", "checkpoints/self_forcing_dmd.pt",
+    "--prompt-path", "Self-Forcing/prompts/moviegen_128.txt",
+    "--output-dir", "{output_dir}/rtn_int2"
+  ],
+  "RTN_INT4": [
+    "python",
+    "scripts/paper_experiments/latency/run_rtn.py",
+    "--phase", "{phase}",
+    "--method", "RTN_INT4",
+    "--frames", "{frames}",
+    "--config-path", "Self-Forcing/third_party/Self-Forcing/configs/self_forcing_dmd.yaml",
+    "--default-config-path", "Self-Forcing/third_party/Self-Forcing/configs/default_config.yaml",
+    "--checkpoint-path", "checkpoints/self_forcing_dmd.pt",
+    "--prompt-path", "Self-Forcing/prompts/moviegen_128.txt",
+    "--output-dir", "{output_dir}/rtn_int4"
+  ]
+}

@@ -1,0 +1,20 @@
+# Python & tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+.DS_Store
+
+# Local tests and tooling
+tests/*
+Causal-Forcing/tests/
+.claude/
+
+# Weights, outputs and cloned evaluation code
+wan_models/
+checkpoints/
+results/
+Self-Forcing/third_party/VBench/
